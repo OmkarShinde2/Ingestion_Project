@@ -1,4 +1,4 @@
-gi
+
 # Employee Data Analysis - Basic Python Project
 
 employees = [

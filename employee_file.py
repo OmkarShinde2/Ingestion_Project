@@ -51,3 +51,4 @@ for employee in employees:
 print("\nDepartment-wise Employee Count:")
 for department, count in department_count.items():
     print(department, ":", count)
+print("finished")    
